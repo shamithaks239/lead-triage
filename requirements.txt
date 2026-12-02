@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic>=2.14.2
+pydantic-settings
+httpx
+dnspython
+python-multipart
+groq
