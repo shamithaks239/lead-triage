@@ -7,3 +7,4 @@ httpx
 dnspython
 python-multipart
 groq
+psycopg[binary]
